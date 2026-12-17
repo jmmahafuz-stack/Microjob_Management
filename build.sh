@@ -15,8 +15,8 @@ import os
 from django.contrib.auth import get_user_model
 
 User = get_user_model()
-email = os.environ["mahafuz@gmail.com"]
-password = os.environ["Mahafuz@@12@@"]
+email = os.environ["DJANGO_SUPERUSER_EMAIL"]
+password = os.environ["DJANGO_SUPERUSER_PASSWORD"]
 
 user = User.objects.filter(**{User.USERNAME_FIELD: email}).first()
 
